@@ -1,10 +1,6 @@
+import { isPalindrome } from "./lib";
 
 const palindrome = `racecar. madam. level. deified. rotator. repaper. wow. mom. dad. noon. civic. radar. kayak. stats. refer. tenet. solos. sexes. rotor. sagas. A man a plan a canal Panama. Was it a car or a cat I saw. Never odd or even. Eva can I see bees in a cave. Mr Owl ate my metal worm. A nut for a jar of tuna. Do geese see God. No lemon no melon. Step on no pets. Live on evasions No i've no evil. Red rum sir is murder. Borrow or rob. Go hang a salami I'm a lasagna hog. racecar. madam. level. deified. rotator. repaper. wow. mom. dad. noon. civic. radar. kayak. stats. refer. tenet. solos. sexes. rotor. sagas. A man a plan a canal Panama. Was it a car or a cat I saw. Never odd or even. Eva can I see bees in a cave. Mr Owl ate my metal worm. A nut for a jar of tuna. Do geese see God. No lemon no melon. Step on no pets. Live on evasions No i've no evil. Red rum sir is murder. Borrow or rob. Go hang a salami I'm a lasagna hog. racecar. madam. level. deified. rotator. repaper. wow. mom. dad. noon. civic.`
-
-
-const isPalindrome = (str: string) => {
-  return str.toLowerCase() === str.toLowerCase().split('').reverse().join('');
-}
 
 const getLongestPalindrome = (str: string) => {
   str = str.toLowerCase()
@@ -44,9 +40,5 @@ console.log(shortPldm.length);
 console.log(getLongestPalindrome(shortPldm));
 
 
-
-
-
-
-
-
+// RUN IN TERMINAL
+// bun --watch ./index.ts

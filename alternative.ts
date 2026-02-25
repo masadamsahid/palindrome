@@ -1,7 +1,4 @@
-const isPalindrome = (str: string) => {
-  return str.toLowerCase() === str.toLowerCase().split('').reverse().join('');
-}
-
+import { isPalindrome } from "./lib";
 
 const getLongestPalindrome1 = (str: string) => {
   str = str.toLowerCase();
@@ -62,5 +59,9 @@ const getLongestPalindrome2 = (str: string) => {
 }
 
 const palindromeText = `The racecar zoomed past at noon, but the madam in the kayak simply said, "Wow, what a level road."`;
+
 console.log(getLongestPalindrome1(palindromeText));
 console.log(getLongestPalindrome2(palindromeText));
+
+// RUN IN TERMINAL
+// bun --watch ./alternative.ts
